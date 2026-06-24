@@ -12,3 +12,6 @@ desktop.ini
 
 # Dependencies (none currently, but reserved)
 node_modules/
+
+# Design reference screenshots (not part of the site)
+Reference/
